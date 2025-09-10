@@ -1,0 +1,77 @@
+{
+  "categories": [
+    {
+      "id": 1,
+      "name": "CSPM Executive Dashboard",
+      "widgets": [
+        {
+          "id": 1,
+          "name": "Cloud Accounts",
+          "text": "Connected (2) Not Connected (2) Total: 4",
+          "chartData": [
+            { "name": "Connected", "value": 2 },
+            { "name": "Not Connected", "value": 2 }
+          ],
+          "chartType": "donut"
+        },
+        {
+          "id": 2,
+          "name": "Cloud Account Risk Assessment",
+          "text": "Failed (1689) Warning (681) Not available (36) Passed (7253) Total: 9659",
+          "chartData": [
+            { "name": "Failed", "value": 1689 },
+            { "name": "Warning", "value": 681 },
+            { "name": "Not available", "value": 36 },
+            { "name": "Passed", "value": 7253 }
+          ],
+          "chartType": "donut"
+        }
+      ]
+    },
+    {
+      "id": 2,
+      "name": "CWPP Dashboard",
+      "widgets": [
+        {
+          "id": 3,
+          "name": "Top 5 Namespace Specific Alerts",
+          "text": "No Graph data available!"
+        },
+        {
+          "id": 4,
+          "name": "Workload Alerts",
+          "text": "No Graph data available!"
+        }
+      ]
+    },
+    {
+      "id": 3,
+      "name": "Registry Scan",
+      "widgets": [
+        {
+          "id": 5,
+          "name": "Image Risk Assessment",
+          "text": "1470 Total Vulnerabilities Critical (9) High (100) Medium (47) Low (1314)",
+          "chartData": [
+            { "name": "Critical", "value": 9 },
+            { "name": "High", "value": 100 },
+            { "name": "Medium", "value": 47 },
+            { "name": "Low", "value": 1314 }
+          ],
+          "chartType": "horizontalBar"
+        },
+        {
+          "id": 6,
+          "name": "Image Security Issues",
+          "text": "2 Total Images 1 Images with Critical Issues 1 Images with High Issues",
+          "chartData": [
+            { "name": "Critical", "value": 1 },
+            { "name": "High", "value": 1 },
+            { "name": "Total Images", "value": 2 }
+          ],
+          "chartType": "horizontalBar"
+        }
+      ]
+    }
+  ]
+}
